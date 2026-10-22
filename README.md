@@ -8,11 +8,15 @@ This project is a **non-commercial, artistic recreation** and is not affiliated 
 ### About
 This repository contains high-quality assets (PSD and exports) recreated from scratch in Adobe Photoshop 2019. The goal of this project is preservation and high-resolution restoration for nostalgic and educational purposes, as well as to provide the community with high-quality tools for customization that stay true to the original aesthetic.
 
-Right now the original wallpapers, their Starter version and logon wallpapers have been recreated from scratch. Logoless versions are also available. They can be found in `/Wallpapers/PNG`.
+The original wallpapers, their Starter version and logon wallpapers have been recreated from scratch. Logoless versions are also available. They can be found in `/Wallpapers/PNG`.
 
-Some system icons have also been recreated. They can be found in `/Icons/PNG`:
+Some system icons have been recreated. They can be found in `/Icons/PNG`:
 
 <img src="Icons/PNG/Info48.png"/> <img src="Icons/PNG/Question48.png"/> <img src="Icons/PNG/Size48.png"/> <img src="Icons/PNG/Warning48.png"/> <img src="Icons/PNG/Error48.png"/> <img src="Icons/PNG/Forbidden48.png"/>
+
+Some tray icons were also recreated. They can be found in `/Tray/PNG`:
+
+<img src="Tray/PNG/Time16.png"/> <img src="Tray/PNG/Time20.png"/> <img src="Tray/PNG/Time24.png"/> <img src="Tray/PNG/Time32.png"/>
 
 ### Technical Details
 - **Tools Used:** Adobe Photoshop 2019
