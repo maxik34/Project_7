@@ -1,6 +1,5 @@
 # Project_7: Windows 7 Assets Recreation
-
-<img src="PreviewImage.png"/>
+<img src="preview.png"/>
 
 ## Disclaimer
 This project is a **non-commercial, artistic recreation** and is not affiliated with, authorized, or endorsed by Microsoft Corporation. All original designs, concepts, and trademarks (including the Windows logo and UI elements) are the property of **Microsoft Corporation**. These assets are recreated from scratch and provided for personal use, nostalgic, and preservation purposes only. You are free to fork this repository, modify the files, and create derivative works for the community. The recreations and source files in this repository are licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.
@@ -8,18 +7,18 @@ This project is a **non-commercial, artistic recreation** and is not affiliated 
 ### About
 This repository contains high-quality assets (PSD and exports) recreated from scratch in Adobe Photoshop 2019. The goal of this project is preservation and high-resolution restoration for nostalgic and educational purposes, as well as to provide the community with high-quality tools for customization that stay true to the original aesthetic.
 
-The original wallpapers, their Starter version and logon wallpapers have been recreated from scratch. Logoless versions are also available. They can be found in `/Wallpapers/PNG`.
+The original wallpapers, their Starter version and logon wallpapers have been recreated from scratch. Logoless versions are also available. They can be found in `/wallpapers/png`.
 
-Some system icons have been recreated. They can be found in `/Icons/PNG`:
+Some system icons have been recreated. They can be found in `/icons/png`:
 
-<img src="Icons/PNG/Info48.png"/> <img src="Icons/PNG/Question48.png"/> <img src="Icons/PNG/Size48.png"/> <img src="Icons/PNG/Warning48.png"/> <img src="Icons/PNG/Error48.png"/> <img src="Icons/PNG/Forbidden48.png"/>
+<img src="icons/png/info-48.png"/> <img src="icons/png/question-48.png"/> <img src="icons/png/size-48.png"/> <img src="icons/png/warning-48.png"/> <img src="icons/png/error-48.png"/> <img src="icons/png/forbidden-48.png"/>
 
-Some tray icons were also recreated. They can be found in `/Tray/PNG`:
+Some tray icons were also recreated. They can be found in `/tray/png`:
 
-<img src="Tray/PNG/Time16.png"/> <img src="Tray/PNG/Time20.png"/> <img src="Tray/PNG/Time24.png"/> <img src="Tray/PNG/Time32.png"/>
+<img src="tray/png/calendar-16.png"/> <img src="tray/png/calendar-20.png"/> <img src="tray/png/calendar-24.png"/> <img src="tray/png/calendar-32.png"/> <img src="tray/png/stopwatch-16.png"/> <img src="tray/png/stopwatch-20.png"/> <img src="tray/png/stopwatch-24.png"/> <img src="tray/png/stopwatch-32.png"/>
 
 ### Technical Details
-- **Tools Used:** Adobe Photoshop 2019
+- **Tools Used**: Adobe Photoshop 2019
 - **Format**: Vector-based PSD
 - **Wallpapers Resolutions (PNG)**:
   - 2K (1920×1200)
